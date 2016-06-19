@@ -1,4 +1,4 @@
-# Client-Server Data Exchange Protocol Description
+# Client-Server Data Exchange Protocol
 
 This document describes how Open Development Assistant communicates between its parts (client and server).
 
